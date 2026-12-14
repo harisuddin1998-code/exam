@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const PORT = process.env.PORT || 8000;
+const PORT = process.env.PORT || 6018;
 const ROOT = __dirname;
 const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/questions.json'), 'utf8').replace(/^\uFEFF/, ''));
 const resultFile = path.join(ROOT, 'data/results.json');
