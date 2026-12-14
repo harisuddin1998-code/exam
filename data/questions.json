@@ -1,0 +1,1402 @@
+﻿[
+    {
+        "id":  1,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "A caller reports his vehicle has just been snatched at gunpoint and is panicking. What is your FIRST priority?",
+        "options":  {
+                        "A":  "Immobilize the engine immediately, whatever the vehicle\u0027s speed",
+                        "B":  "Complete full identity verification of the caller before doing anything else",
+                        "C":  "Confirm the registration number and incident location, open live tracking, and escalate to the supervisor, recovery team and police immediately",
+                        "D":  "Ask the caller to follow the vehicle and keep reporting its location"
+                    },
+        "answer":  "C",
+        "rationale":  "Speed saves the vehicle. Confirm the essentials, pull live tracking and escalate at once; detailed verification must not delay the response, and the client must never chase armed snatchers."
+    },
+    {
+        "id":  2,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "During a snatching, the client demands the exact live location so he can recover the vehicle himself. What do you do?",
+        "options":  {
+                        "A":  "Share the live location — it is his vehicle",
+                        "B":  "Share it only on WhatsApp so there is a record",
+                        "C":  "Tell him the tracker has stopped working",
+                        "D":  "Refuse politely, explain the safety risk, and assure him the location is being shared with police/CPLC and the recovery team while you keep him updated"
+                    },
+        "answer":  "D",
+        "rationale":  "Snatchers are usually armed. Live location goes only to law enforcement and the trained recovery team; the client is kept informed, never sent into danger."
+    },
+    {
+        "id":  3,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "When may the engine immobilizer (kill-switch) be used in a theft/snatching case?",
+        "options":  {
+                        "A":  "Whenever the client asks, without informing the supervisor",
+                        "B":  "Only when authorized under the SOP and safe to do so, considering the vehicle\u0027s speed and surroundings",
+                        "C":  "Never — immobilization is not part of tracking services",
+                        "D":  "Immediately on every theft alert, regardless of speed"
+                    },
+        "answer":  "B",
+        "rationale":  "Immobilization is a controlled action: authorized, and only when it will not endanger occupants or the public."
+    },
+    {
+        "id":  4,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "Police have been informed and the snatched vehicle is moving on the highway. What is your role now?",
+        "options":  {
+                        "A":  "Call the snatchers on the client\u0027s phone and negotiate",
+                        "B":  "Your job is done once police are informed",
+                        "C":  "Provide continuous live location, speed and direction updates to police/recovery and log every timestamp and action",
+                        "D":  "Post the location in a public WhatsApp group for help"
+                    },
+        "answer":  "C",
+        "rationale":  "The control room is the eyes of the recovery: continuous updates and a complete time-stamped log."
+    },
+    {
+        "id":  5,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "A caller reports a snatching, but the portal shows the vehicle parked at the owner\u0027s home, ignition off, no recent movement. What do you do?",
+        "options":  {
+                        "A":  "Immobilize the vehicle immediately",
+                        "B":  "Tell the caller he is mistaken and close the call",
+                        "C":  "Share the parked location with the caller to prove it is safe",
+                        "D":  "Do not dismiss it — verify with the registered owner, check last movement and device status, and escalate if there is any doubt"
+                    },
+        "answer":  "D",
+        "rationale":  "It may be a false alarm, a family member using the vehicle, or a device issue. Verify before concluding; never share location with an unverified caller."
+    },
+    {
+        "id":  6,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Multi-select",
+        "question":  "Which information must be passed to police/CPLC in a snatching case? (Select all that apply)",
+        "options":  {
+                        "A":  "Vehicle registration number, make, model and colour",
+                        "B":  "The client\u0027s portal password",
+                        "C":  "Live GPS coordinates, speed and direction of travel",
+                        "D":  "Incident time, incident location and owner\u0027s contact number"
+                    },
+        "answer":  "A, C, D",
+        "rationale":  "Police need identification, live position and incident facts. Passwords are never shared with anyone."
+    },
+    {
+        "id":  7,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "A snatching alert comes in at night and your supervisor is not answering. What do you do?",
+        "options":  {
+                        "A":  "Wait until the supervisor calls back before acting",
+                        "B":  "Handle it alone and inform the supervisor in the morning",
+                        "C":  "Escalate to the next level/management and inform police/recovery directly as per SOP — do not let the response wait",
+                        "D":  "Ask the client to call the police himself and close the alert"
+                    },
+        "answer":  "C",
+        "rationale":  "Emergencies never wait for one person. Escalate up the chain and start the response."
+    },
+    {
+        "id":  8,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "The client insists you immobilize the vehicle immediately, but it is moving fast and his family may still be inside. What is correct?",
+        "options":  {
+                        "A":  "Immobilize and then inform the supervisor",
+                        "B":  "Obey the client — he owns the vehicle",
+                        "C":  "Do not immobilize in a way that endangers the occupants; escalate to the supervisor and let police lead, keeping live tracking updates flowing",
+                        "D":  "Disconnect the call to avoid argument"
+                    },
+        "answer":  "C",
+        "rationale":  "Life comes before the vehicle. A sudden stop at speed with occupants inside can cause a crash or provoke the criminals."
+    },
+    {
+        "id":  9,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "The vehicle has been recovered by police. What are your closing actions?",
+        "options":  {
+                        "A":  "Confirm recovery with police/recovery team, inform the client, check device status, and complete the incident report with all timestamps",
+                        "B":  "Close the alert immediately without informing anyone",
+                        "C":  "Ask the client to pay a recovery fee to the control room",
+                        "D":  "Delete the incident log to protect client privacy"
+                    },
+        "answer":  "A",
+        "rationale":  "Recovery is not complete until the client is informed, the device is checked and the incident is fully documented."
+    },
+    {
+        "id":  10,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "A snatching alert and a routine password-reset call arrive at the same time, and you are alone. What do you do?",
+        "options":  {
+                        "A":  "Handle the password reset first because it is quicker",
+                        "B":  "Merge both callers on a conference call",
+                        "C":  "Ask the snatching victim to hold while you reset the password",
+                        "D":  "Prioritize the snatching alert; put the routine caller on brief hold with an apology or queue him for a callback"
+                    },
+        "answer":  "D",
+        "rationale":  "Life-and-property emergencies always outrank routine service calls."
+    },
+    {
+        "id":  11,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "A man calls claiming to be a police officer and asks for a vehicle\u0027s live location. What must you do?",
+        "options":  {
+                        "A":  "Ask him to send his CNIC photo on WhatsApp and then share",
+                        "B":  "Share only the last known location, not live",
+                        "C":  "Verify his identity through official channels/supervisor approval before sharing any location",
+                        "D":  "Share it — police requests are always genuine"
+                    },
+        "answer":  "C",
+        "rationale":  "Authority claims are a classic social-engineering trick. Verify through official channels first."
+    },
+    {
+        "id":  12,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "Ten minutes after a snatching, the tracker goes offline. What do you do?",
+        "options":  {
+                        "A":  "Assume the vehicle is lost and close the case",
+                        "B":  "Give police the last known coordinates, time, speed and direction; possible jammer or battery disconnect; keep monitoring for reconnection and update police",
+                        "C":  "Restart the device remotely and wait silently",
+                        "D":  "Tell the client tracking has failed and nothing more can be done"
+                    },
+        "answer":  "B",
+        "rationale":  "Last known position plus direction is still valuable intelligence, and devices often reconnect."
+    },
+    {
+        "id":  13,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "A TV reporter calls asking for details of a snatching your company is tracking. What do you do?",
+        "options":  {
+                        "A":  "Confirm only the vehicle registration number",
+                        "B":  "Give no information and refer the caller to management",
+                        "C":  "Share basic details — publicity helps recovery",
+                        "D":  "Share details if the reporter promises not to name the client"
+                    },
+        "answer":  "B",
+        "rationale":  "Client incidents are confidential. All media queries go to management."
+    },
+    {
+        "id":  14,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Single answer",
+        "question":  "The client asks you to call the snatched vehicle\u0027s tracker SIM / his phone left in the car and talk to the snatchers. What is correct?",
+        "options":  {
+                        "A":  "Call and warn the snatchers that police are coming",
+                        "B":  "Call but stay silent to listen to their conversation",
+                        "C":  "Send an SMS threatening the snatchers",
+                        "D":  "Refuse — contact with criminals is a police matter; your role is tracking, escalation and client updates"
+                    },
+        "answer":  "D",
+        "rationale":  "Direct contact can endanger the client and compromise the police operation."
+    },
+    {
+        "id":  15,
+        "category":  "Vehicle Snatching \u0026 Theft Response",
+        "type":  "Multi-select",
+        "question":  "Which entries belong in the incident log during a snatching? (Select all that apply)",
+        "options":  {
+                        "A":  "Your personal opinion about the client\u0027s carelessness",
+                        "B":  "Time of alert and of every action taken",
+                        "C":  "Who was informed (supervisor, recovery, police) and when",
+                        "D":  "Coordinates/locations shared and with whom"
+                    },
+        "answer":  "B, C, D",
+        "rationale":  "The log is a factual, time-stamped record — no opinions, no blame."
+    },
+    {
+        "id":  16,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "A \u0027Battery Disconnected\u0027 alert arrives at 3 AM. The vehicle is at the client\u0027s home with no movement. First step?",
+        "options":  {
+                        "A":  "Immobilize the vehicle",
+                        "B":  "Call the customer on the registered number to verify whether the vehicle is parked safely, under maintenance, or tampered with",
+                        "C":  "Dispatch the recovery team immediately",
+                        "D":  "Ignore it until morning shift"
+                    },
+        "answer":  "B",
+        "rationale":  "Verify with the owner first; most night alerts are maintenance or a weak battery, but each must be confirmed."
+    },
+    {
+        "id":  17,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "Battery tamper alert arrives together with a towing alert and the vehicle is moving. How do you treat it?",
+        "options":  {
+                        "A":  "Call the client in the morning",
+                        "B":  "As a technical fault — raise a ticket",
+                        "C":  "Wait to see if it stops on its own",
+                        "D":  "As a possible theft attempt — escalate to supervisor, alert recovery team/police as per SOP and monitor continuously"
+                    },
+        "answer":  "D",
+        "rationale":  "Tamper + movement is a theft pattern until proven otherwise."
+    },
+    {
+        "id":  18,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "What does a \u0027GPS Jammer\u0027 alert most likely mean?",
+        "options":  {
+                        "A":  "A device is deliberately blocking GPS signals — treat as a high-priority security threat and call the owner immediately",
+                        "B":  "The vehicle is in a basement",
+                        "C":  "The device battery is low",
+                        "D":  "The SIM has expired"
+                    },
+        "answer":  "A",
+        "rationale":  "Jammers are used by thieves to blind the tracker. It is a security alert, not a technical one."
+    },
+    {
+        "id":  19,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "A device has been offline for two days. The client confirms the vehicle is parked in basement parking. What do you do?",
+        "options":  {
+                        "A":  "Log the client\u0027s confirmation, explain basement coverage limits, and raise a technical ticket only if it stays offline after the vehicle comes out",
+                        "B":  "Close the alert without logging",
+                        "C":  "Treat it as theft and inform police",
+                        "D":  "Ask the client to remove the device"
+                    },
+        "answer":  "A",
+        "rationale":  "Basements block GPS/GSM. Confirm safety, document, and follow up if it does not reconnect in open area."
+    },
+    {
+        "id":  20,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "What is the difference between \u0027Offline / No Signal\u0027 and a \u0027Jammer\u0027 alert?",
+        "options":  {
+                        "A":  "Jammer means the battery is disconnected",
+                        "B":  "Offline means the device is not communicating (network, power or coverage); a jammer alert means the device detects deliberate signal blocking",
+                        "C":  "They are the same thing",
+                        "D":  "Offline only happens at night"
+                    },
+        "answer":  "B",
+        "rationale":  "Offline has many innocent causes; a jammer detection points to criminal intent."
+    },
+    {
+        "id":  21,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "After the main battery is disconnected, why must the control room act quickly?",
+        "options":  {
+                        "A":  "The SIM expires within one hour",
+                        "B":  "The device runs on its internal backup battery for a limited time, after which tracking is lost",
+                        "C":  "The vehicle cannot be immobilized after one hour",
+                        "D":  "The client will be charged extra"
+                    },
+        "answer":  "B",
+        "rationale":  "Backup battery time is limited — that window is when the vehicle can still be located."
+    },
+    {
+        "id":  22,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "The client confirms his vehicle is at a workshop for battery replacement and a tamper alert has arrived. Correct handling?",
+        "options":  {
+                        "A":  "Escalate to police anyway",
+                        "B":  "Disable alerts for that vehicle permanently",
+                        "C":  "Tell the client to disconnect the tracker during repairs",
+                        "D":  "Verify with the client, log the workshop visit, monitor until the device reconnects, and follow up if it does not"
+                    },
+        "answer":  "D",
+        "rationale":  "Confirmed maintenance is logged and monitored to reconnection — alerts are never permanently disabled on a verbal request."
+    },
+    {
+        "id":  23,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Multi-select",
+        "question":  "On an offline alert, which checks should you make? (Select all that apply)",
+        "options":  {
+                        "A":  "Call the client to confirm the vehicle is secure",
+                        "B":  "Last known location, time and ignition status",
+                        "C":  "Whether the vehicle may be in a known low-coverage area",
+                        "D":  "The client\u0027s bank account status"
+                    },
+        "answer":  "A, B, C",
+        "rationale":  "Last position, coverage context and client confirmation decide whether it is technical or security."
+    },
+    {
+        "id":  24,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "A vehicle goes offline every night at the same location and reconnects every morning. Most likely cause and action?",
+        "options":  {
+                        "A":  "SIM fraud — block the SIM",
+                        "B":  "Theft every night — inform police",
+                        "C":  "Faulty device — replace immediately without checking",
+                        "D":  "Basement/covered parking blocking signals — log the pattern, inform the client, technical check only if the pattern changes"
+                    },
+        "answer":  "D",
+        "rationale":  "A regular nightly pattern at one spot is coverage, not crime. Document it so future CSOs don\u0027t panic."
+    },
+    {
+        "id":  25,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "Battery voltage alerts show the vehicle battery weakening day by day. What should you do?",
+        "options":  {
+                        "A":  "Wait until the device goes offline, then call",
+                        "B":  "Nothing — voltage is not the control room\u0027s concern",
+                        "C":  "Immobilize the vehicle to save battery",
+                        "D":  "Inform the client proactively: a dead battery will take the tracker offline; suggest battery/alternator check"
+                    },
+        "answer":  "D",
+        "rationale":  "Proactive warning prevents an offline vehicle and a worried client."
+    },
+    {
+        "id":  26,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "A device goes offline minutes after a geo-fence exit alert at night. How do you treat it?",
+        "options":  {
+                        "A":  "As possible theft: call the owner immediately, escalate to supervisor/recovery, share last known location",
+                        "B":  "As a network issue — check tomorrow",
+                        "C":  "As a routine NR case for the morning list",
+                        "D":  "Send the client an SMS and close the alert"
+                    },
+        "answer":  "A",
+        "rationale":  "Geo-fence exit followed by silence is a theft pattern until the owner confirms otherwise."
+    },
+    {
+        "id":  27,
+        "category":  "Battery Tamper, Jammer \u0026 Offline Alerts",
+        "type":  "Single answer",
+        "question":  "Battery tamper + ignition ON alert; the owner is unreachable on all numbers. What do you do?",
+        "options":  {
+                        "A":  "Keep calling only, and wait",
+                        "B":  "Close the alert as \u0027customer unreachable\u0027",
+                        "C":  "Immobilize without informing anyone",
+                        "D":  "Escalate to the supervisor, dispatch recovery as per SOP, keep trying alternate contacts, and monitor the vehicle continuously"
+                    },
+        "answer":  "D",
+        "rationale":  "Unreachable owner plus tamper plus ignition is escalated, not parked."
+    },
+    {
+        "id":  28,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "A geo-fence exit alert arrives and the owner confirms the driver is on an authorized route. Correct action?",
+        "options":  {
+                        "A":  "Log the verification call outcome in the alert history and close the alert",
+                        "B":  "Call the driver and warn him",
+                        "C":  "Escalate to recovery anyway",
+                        "D":  "Immobilize the vehicle until it returns"
+                    },
+        "answer":  "A",
+        "rationale":  "Authorized movement is verified, logged and closed — the log is the proof you checked."
+    },
+    {
+        "id":  29,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "Late-night ignition alert: the owner confirms nobody is authorized to move the vehicle. What now?",
+        "options":  {
+                        "A":  "Log it for the morning report",
+                        "B":  "Initiate theft protocol: immobilize if permitted, notify recovery team and police, keep the owner updated",
+                        "C":  "Wait 30 minutes to see where it goes",
+                        "D":  "Ask the owner to go and check himself"
+                    },
+        "answer":  "B",
+        "rationale":  "Unauthorized night movement is treated as theft in progress."
+    },
+    {
+        "id":  30,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "How should a routine overspeed alert normally be handled?",
+        "options":  {
+                        "A":  "Ignore all overspeed alerts",
+                        "B":  "Call the driver immediately at any hour and scold him",
+                        "C":  "Verify the alert, inform the client/fleet manager as per their package/SOP, and log it for reporting",
+                        "D":  "Immobilize the vehicle until it slows down"
+                    },
+        "answer":  "C",
+        "rationale":  "Overspeed is a fleet-management/reporting matter handled per the client\u0027s package, not an emergency immobilization."
+    },
+    {
+        "id":  31,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "Harsh braking and rash-driving alerts keep coming for one driver. The control room\u0027s role is to:",
+        "options":  {
+                        "A":  "Fine the driver",
+                        "B":  "Block the vehicle\u0027s ignition",
+                        "C":  "Report the pattern to the fleet manager/client with data so they can counsel the driver",
+                        "D":  "Delete the alerts so the client is not disturbed"
+                    },
+        "answer":  "C",
+        "rationale":  "We supply evidence and patterns; driver discipline is the client\u0027s decision."
+    },
+    {
+        "id":  32,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "A truck\u0027s engine has been idling for 3 hours at a stand. Why does the control room inform the fleet manager?",
+        "options":  {
+                        "A":  "It is not our concern at all",
+                        "B":  "Long idling wastes fuel and indicates possible misuse; the fleet manager can act on it",
+                        "C":  "The tracker will be damaged",
+                        "D":  "Idling is illegal everywhere"
+                    },
+        "answer":  "B",
+        "rationale":  "Idle-time monitoring is a core fleet cost-control service."
+    },
+    {
+        "id":  33,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "A door-open / AC-on sensor alert arrives on a parked vehicle at night. First step?",
+        "options":  {
+                        "A":  "Disable the sensor remotely",
+                        "B":  "Ignore sensor alerts at night",
+                        "C":  "Verify vehicle status on the portal and call the registered contact to confirm whether it is authorized",
+                        "D":  "Dispatch recovery immediately"
+                    },
+        "answer":  "C",
+        "rationale":  "Verify first: authorized loading/maintenance vs possible break-in."
+    },
+    {
+        "id":  34,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Multi-select",
+        "question":  "Before calling the client about a geo-fence alert, what should you check? (Select all that apply)",
+        "options":  {
+                        "A":  "Alert time, location and direction of movement",
+                        "B":  "Vehicle ignition and speed status",
+                        "C":  "Whether the movement matches an authorized schedule/route",
+                        "D":  "The client\u0027s outstanding invoice amount"
+                    },
+        "answer":  "A, B, C",
+        "rationale":  "Check the facts first so the call is informed; billing status is irrelevant to an alert."
+    },
+    {
+        "id":  35,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "A driver claims a geo-fence alert is false because he never left the yard. The track shows a brief jump outside the fence. Likely explanation and action?",
+        "options":  {
+                        "A":  "The driver is lying — report him",
+                        "B":  "Shrink the geo-fence without telling the client",
+                        "C":  "Possible GPS drift near the boundary; check the track history, explain it to the client, log it, and raise a technical check if it repeats",
+                        "D":  "Delete the alert from history"
+                    },
+        "answer":  "C",
+        "rationale":  "GPS positions can drift near boundaries. Verify with track history before accusing anyone."
+    },
+    {
+        "id":  36,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "A sudden fuel-level drop alert arrives while the vehicle is parked with ignition off. Correct handling?",
+        "options":  {
+                        "A":  "Verify location/ignition status, inform the owner promptly (possible fuel theft), and note that sensor calibration will be checked if readings look faulty",
+                        "B":  "Ignore — fuel sensors are always wrong",
+                        "C":  "Wait for the monthly report",
+                        "D":  "Accuse the driver directly"
+                    },
+        "answer":  "A",
+        "rationale":  "Sudden parked fuel drop is a possible theft; inform the owner fast, but don\u0027t accuse without evidence."
+    },
+    {
+        "id":  37,
+        "category":  "Geo-fence \u0026 Other Alerts",
+        "type":  "Single answer",
+        "question":  "A refrigerated vehicle\u0027s temperature reading suddenly shows 327°C. What does this most likely indicate, and what do you do?",
+        "options":  {
+                        "A":  "Tell the client his cargo is destroyed",
+                        "B":  "An impossible value like 327°C indicates a sensor fault; inform the client of the faulty reading and raise a technical ticket, while checking the trend of previous readings",
+                        "C":  "Ignore it — temperature is not monitored",
+                        "D":  "The cargo is on fire — call the fire brigade"
+                    },
+        "answer":  "B",
+        "rationale":  "Impossible sentinel values mean sensor failure, not real temperature. Report the fault, don\u0027t create panic."
+    },
+    {
+        "id":  38,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "A customer has forgotten his app/portal password. What is the correct process?",
+        "options":  {
+                        "A":  "Ask his name and read the password aloud",
+                        "B":  "Verify identity (registered name, registration number, registered mobile match and security questions from the CRM), then trigger an automated reset link/OTP to the registered number or email — never read a password aloud",
+                        "C":  "Reset it and SMS the new password to whatever number he is calling from",
+                        "D":  "Tell him to visit the office with his CNIC copy only"
+                    },
+        "answer":  "B",
+        "rationale":  "Verify first, then system-generated reset to the registered contact only."
+    },
+    {
+        "id":  39,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "A caller asks for a vehicle\u0027s live location, saying he is the owner\u0027s brother. He is not on the account. What do you do?",
+        "options":  {
+                        "A":  "Share only the area name, not exact location",
+                        "B":  "Refuse until he is verified/authorized on the account; offer to call the registered owner for confirmation",
+                        "C":  "Share it if he knows the registration number",
+                        "D":  "Share it — family members are allowed"
+                    },
+        "answer":  "B",
+        "rationale":  "Only authorized persons on the account receive location information."
+    },
+    {
+        "id":  40,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "A caller knows the owner\u0027s name and registration number but is calling from an unregistered number and wants the location. Correct approach?",
+        "options":  {
+                        "A":  "Ask him one easy question and share",
+                        "B":  "Share it — he knows enough details",
+                        "C":  "Share it but log that the number was unregistered",
+                        "D":  "Complete full verification and preferably call back on the registered number before sharing anything"
+                    },
+        "answer":  "D",
+        "rationale":  "Names and plates are easily known. The registered number callback is the real check."
+    },
+    {
+        "id":  41,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "An employee of a client company (not an authorized contact) asks for the full fleet movement report. What do you do?",
+        "options":  {
+                        "A":  "Decline and refer him to the company\u0027s authorized contact / account holder for approval",
+                        "B":  "Ask him to get his manager to call, then send without verification",
+                        "C":  "Email it to him — he works for the client",
+                        "D":  "Send only half the report"
+                    },
+        "answer":  "A",
+        "rationale":  "Fleet data goes only to authorized contacts on the account."
+    },
+    {
+        "id":  42,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Multi-select",
+        "question":  "Which of these must NEVER be shared with a caller? (Select all that apply)",
+        "options":  {
+                        "A":  "Another client\u0027s vehicle location or data",
+                        "B":  "Live location to an unverified caller",
+                        "C":  "The customer\u0027s own vehicle status after proper verification",
+                        "D":  "The customer\u0027s portal password read aloud"
+                    },
+        "answer":  "A, B, D",
+        "rationale":  "Passwords, other clients\u0027 data and unverified location requests are absolute no-go areas."
+    },
+    {
+        "id":  43,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "A customer offers to tell you the OTP he just received so you can \u0027complete the reset for him\u0027. What do you do?",
+        "options":  {
+                        "A":  "Accept it and complete the reset",
+                        "B":  "Note the OTP in the CRM for future use",
+                        "C":  "Ask him to WhatsApp a screenshot of the OTP",
+                        "D":  "Refuse — a CSO never needs the customer\u0027s OTP; the customer enters it himself in the app/portal"
+                    },
+        "answer":  "D",
+        "rationale":  "Anyone asking for an OTP is a fraud risk — including us. The customer uses it himself."
+    },
+    {
+        "id":  44,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Multi-select",
+        "question":  "Which information can be used to verify a caller? (Select all that apply)",
+        "options":  {
+                        "A":  "Information recorded in the CRM, such as the emergency contact name",
+                        "B":  "Vehicle registration number on the account",
+                        "C":  "The caller\u0027s claim that he is in a hurry",
+                        "D":  "Registered mobile number matching the CRM"
+                    },
+        "answer":  "A, B, D",
+        "rationale":  "Verification uses data actually recorded in the CRM — urgency is not verification."
+    },
+    {
+        "id":  45,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "A customer wants to change the registered mobile number on his account. Correct process?",
+        "options":  {
+                        "A":  "Change it on verbal request",
+                        "B":  "Add the new number without removing the old and inform no one",
+                        "C":  "Verify identity fully, follow the authorized change process (confirmation via old number / written request as per SOP), update the CRM and log the change",
+                        "D":  "Refuse all number changes"
+                    },
+        "answer":  "C",
+        "rationale":  "The registered number is the key to the account; changing it needs strict verification and a log."
+    },
+    {
+        "id":  46,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "The same unknown number calls repeatedly asking where a particular vehicle is parked at night. What do you do?",
+        "options":  {
+                        "A":  "Give a false location to mislead him",
+                        "B":  "Block the number yourself without informing anyone",
+                        "C":  "Share nothing, log every attempt, and alert your supervisor — this may be surveillance before a theft",
+                        "D":  "Answer once to stop the calls"
+                    },
+        "answer":  "C",
+        "rationale":  "Repeated location fishing is a red flag for planned theft. Log and escalate."
+    },
+    {
+        "id":  47,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "A client asks you to delete last month\u0027s tracking history of his vehicle. What do you do?",
+        "options":  {
+                        "A":  "Delete it — it is his data",
+                        "B":  "Delete only the days he specifies",
+                        "C":  "Explain you are not authorized to delete records and escalate the request to management as per policy",
+                        "D":  "Ask a colleague to delete it so your name is not on it"
+                    },
+        "answer":  "C",
+        "rationale":  "Record deletion is a management/policy decision, never a CSO\u0027s."
+    },
+    {
+        "id":  48,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "Police request a vehicle\u0027s location for a non-emergency inquiry (e.g., a traffic matter). Correct handling?",
+        "options":  {
+                        "A":  "Verify the official request and take supervisor approval before sharing, and log what was shared",
+                        "B":  "Refuse all police requests",
+                        "C":  "Share immediately like an emergency",
+                        "D":  "Share if the officer sounds genuine"
+                    },
+        "answer":  "A",
+        "rationale":  "Non-emergency disclosure needs verified official request plus approval and a log."
+    },
+    {
+        "id":  49,
+        "category":  "Customer Verification, Password \u0026 Privacy",
+        "type":  "Single answer",
+        "question":  "A caller pressures you: \u0027I am the owner\u0027s son, he is in hospital, just tell me where the car is, hurry!\u0027 You cannot verify him. What do you do?",
+        "options":  {
+                        "A":  "Stay polite and empathetic, explain verification is for the owner\u0027s own protection, offer to call the registered number/owner immediately and help through the proper channel",
+                        "B":  "Hang up",
+                        "C":  "Share only the city name",
+                        "D":  "Share it — it is an emergency"
+                    },
+        "answer":  "A",
+        "rationale":  "Urgency and emotion are the oldest social-engineering tools. Empathy yes, bypassing verification no."
+    },
+    {
+        "id":  50,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "What is the correct SOP for placing a customer on hold?",
+        "options":  {
+                        "A":  "Put him on hold silently and return when free",
+                        "B":  "Hold is not allowed under any circumstances",
+                        "C":  "Keep him on hold until the task is fully done, however long it takes",
+                        "D":  "Explain the reason, ask permission, do not exceed 45–60 seconds without checking back with an update, and thank him for holding when you return"
+                    },
+        "answer":  "D",
+        "rationale":  "Permission, a time limit with check-backs, and thanks on return."
+    },
+    {
+        "id":  51,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "An angry customer is shouting about a service failure. Correct approach?",
+        "options":  {
+                        "A":  "Tell him to call back when he is calm and disconnect",
+                        "B":  "Stay calm, listen without interrupting, acknowledge his concern, take action per SOP and give clear updates",
+                        "C":  "Shout back to establish control",
+                        "D":  "Transfer him to any colleague to get rid of him"
+                    },
+        "answer":  "B",
+        "rationale":  "Calm, listen, acknowledge, act, update — never argue."
+    },
+    {
+        "id":  52,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "A panicked customer reports an emergency but is giving information in a confused order. What do you do?",
+        "options":  {
+                        "A":  "Use a calm voice, guide him to the essential facts (registration number, location, what happened), reassure him with the actions you are taking",
+                        "B":  "Put him on hold until he settles",
+                        "C":  "Ask him to send everything on WhatsApp instead",
+                        "D":  "Tell him to calm down and call again"
+                    },
+        "answer":  "A",
+        "rationale":  "You structure the call: essential facts first, reassurance through visible action."
+    },
+    {
+        "id":  53,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "A caller becomes abusive and uses foul language despite your polite requests. What is correct?",
+        "options":  {
+                        "A":  "Remain professional, warn politely that you will have to disconnect/escalate as per policy if it continues, involve the supervisor, and log the call",
+                        "B":  "Disconnect immediately without a word",
+                        "C":  "Abuse him back so he learns",
+                        "D":  "Put him on indefinite hold as punishment"
+                    },
+        "answer":  "A",
+        "rationale":  "Professionalism with a clear, policy-based boundary — and a log."
+    },
+    {
+        "id":  54,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "A customer is speaking a language you do not understand well. What do you do?",
+        "options":  {
+                        "A":  "Tell him to send someone else to call",
+                        "B":  "Keep him on the line, bring in a colleague who speaks the language or use simple words/language support, and ensure his issue is understood and logged",
+                        "C":  "Disconnect and hope he calls again",
+                        "D":  "Answer in your own language loudly"
+                    },
+        "answer":  "B",
+        "rationale":  "The customer\u0027s problem still gets solved — use the team\u0027s language skills."
+    },
+    {
+        "id":  55,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "Call queue is long and an emergency alert call is waiting. What do you prioritize?",
+        "options":  {
+                        "A":  "Ignore the emergency until the queue clears",
+                        "B":  "Prioritize the emergency; give routine callers a brief apology/hold or callback arrangement",
+                        "C":  "Disconnect routine callers without explanation",
+                        "D":  "Finish routine calls in order — first come, first served"
+                    },
+        "answer":  "B",
+        "rationale":  "Emergencies jump the queue; routine callers get courtesy, not silence."
+    },
+    {
+        "id":  56,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "A customer complains that the previous CSO mishandled his case. Correct response?",
+        "options":  {
+                        "A":  "Apologize for his experience, listen, log the complaint, resolve or escalate his issue, and do not blame the colleague",
+                        "B":  "Ask him to forget it and move on",
+                        "C":  "Defend your colleague and argue the facts",
+                        "D":  "Tell him the previous CSO has been fired"
+                    },
+        "answer":  "A",
+        "rationale":  "Own the experience, fix the issue, log the complaint — internal review is management\u0027s job."
+    },
+    {
+        "id":  57,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Multi-select",
+        "question":  "Which elements belong in a proper call opening? (Select all that apply)",
+        "options":  {
+                        "A":  "Demanding the customer\u0027s password",
+                        "B":  "Greeting and company name",
+                        "C":  "Your name",
+                        "D":  "Asking how you may help"
+                    },
+        "answer":  "B, C, D",
+        "rationale":  "Greeting, company, your name, offer of help. Passwords are never demanded."
+    },
+    {
+        "id":  58,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "A customer asks a technical question you genuinely do not know the answer to. What do you do?",
+        "options":  {
+                        "A":  "Do not guess — check with a colleague/supervisor or take his number, find the correct answer, call back, and log it",
+                        "B":  "Guess confidently so the customer is satisfied",
+                        "C":  "Tell him the feature does not exist",
+                        "D":  "Transfer him to sales"
+                    },
+        "answer":  "A",
+        "rationale":  "A wrong confident answer damages trust and can cause real loss. Verify and call back."
+    },
+    {
+        "id":  59,
+        "category":  "Call Handling \u0026 Difficult Customers",
+        "type":  "Single answer",
+        "question":  "How should a service call properly end?",
+        "options":  {
+                        "A":  "Summarize the action taken/next step, confirm the customer is satisfied or knows what happens next, and give a reference/ticket number if applicable",
+                        "B":  "Disconnect as soon as you have the information",
+                        "C":  "Ask the customer to rate you 5 stars",
+                        "D":  "Keep talking until the customer disconnects"
+                    },
+        "answer":  "A",
+        "rationale":  "Summary, next step, confirmation, reference — the customer leaves knowing where things stand."
+    },
+    {
+        "id":  60,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "What is a Non-Reporting (NR) vehicle?",
+        "options":  {
+                        "A":  "A vehicle with an expired registration",
+                        "B":  "A vehicle whose tracker has not reported/communicated for the defined period (e.g., 24 hours offline) and is moved to the NR grid for follow-up",
+                        "C":  "A vehicle that has never been installed",
+                        "D":  "A vehicle whose driver does not answer calls"
+                    },
+        "answer":  "B",
+        "rationale":  "NR is about the device not reporting for the defined period — it triggers the follow-up workflow."
+    },
+    {
+        "id":  61,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "First step when working an NR vehicle from the grid?",
+        "options":  {
+                        "A":  "Send the client a bill for a new device",
+                        "B":  "Assign a technician immediately",
+                        "C":  "Check last report time, last location and status, then call the client to verify the vehicle\u0027s actual status",
+                        "D":  "Remove it from the system"
+                    },
+        "answer":  "C",
+        "rationale":  "Data first, then client verification — many NR cases are parked/sold vehicles, not faults."
+    },
+    {
+        "id":  62,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "The client confirms the NR vehicle was sold months ago. Correct action?",
+        "options":  {
+                        "A":  "Delete the vehicle yourself immediately",
+                        "B":  "Transfer the tracker to the new owner without documentation",
+                        "C":  "Keep calling him every week anyway",
+                        "D":  "Update the record through the proper process, stop repeated follow-up calls, and log the outcome"
+                    },
+        "answer":  "D",
+        "rationale":  "Sold/parked confirmations are recorded through process so the NR list stays clean."
+    },
+    {
+        "id":  63,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "What is a REDO in control-room operations?",
+        "options":  {
+                        "A":  "Restarting the tracking portal",
+                        "B":  "Re-issuing an invoice",
+                        "C":  "A technician revisit to rectify a faulty installation/device issue, which must be assigned, followed up and confirmed resolved with the client",
+                        "D":  "Repeating a phone call"
+                    },
+        "answer":  "C",
+        "rationale":  "REDO = revisit to fix. Assignment, follow-up and client confirmation close the loop."
+    },
+    {
+        "id":  64,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Multi-select",
+        "question":  "Which outcomes must be logged after an NR follow-up call? (Select all that apply)",
+        "options":  {
+                        "A":  "Client\u0027s response and the vehicle\u0027s confirmed status",
+                        "B":  "Your guess about why the client did not answer earlier",
+                        "C":  "Technician assigned, if any, and follow-up date",
+                        "D":  "Next action and its owner"
+                    },
+        "answer":  "A, C, D",
+        "rationale":  "Facts, assignment and next action — no guesses in the log."
+    },
+    {
+        "id":  65,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "A vehicle is NR but the client says it runs daily on route. Most likely issue and action?",
+        "options":  {
+                        "A":  "Close the case since the client is satisfied",
+                        "B":  "Possible device, wiring or SIM fault — raise a technical ticket and assign a technician for inspection",
+                        "C":  "The vehicle must be stolen",
+                        "D":  "The client is lying"
+                    },
+        "answer":  "B",
+        "rationale":  "Running vehicle + silent tracker = technical fault until proven otherwise."
+    },
+    {
+        "id":  66,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "The same vehicle returns to NR two weeks after a technician\u0027s REDO visit. What do you do?",
+        "options":  {
+                        "A":  "Tell the client nothing more can be done",
+                        "B":  "Assign the same REDO again silently",
+                        "C":  "Remove the vehicle from NR permanently",
+                        "D":  "Escalate: review installation quality/device health with the supervisor; a device replacement or deeper inspection may be needed"
+                    },
+        "answer":  "D",
+        "rationale":  "Repeat failure after a fix is an escalation, not another blind revisit."
+    },
+    {
+        "id":  67,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "How should a long NR list be prioritized?",
+        "options":  {
+                        "A":  "Only vehicles of clients who shout the loudest",
+                        "B":  "Alphabetical order of client name",
+                        "C":  "By risk and age — longest offline and high-risk cases first, as per SOP, while covering the full list systematically",
+                        "D":  "Randomly, to keep it fair"
+                    },
+        "answer":  "C",
+        "rationale":  "Risk and age first, but every vehicle gets worked — none is silently dropped."
+    },
+    {
+        "id":  68,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "The client of an NR vehicle is unreachable after multiple attempts. Correct handling?",
+        "options":  {
+                        "A":  "Try alternate registered numbers and approved channels (SMS/WhatsApp per policy), log every attempt, and escalate if it remains unreachable",
+                        "B":  "Close the case as resolved",
+                        "C":  "Stop trying after one call",
+                        "D":  "Visit the client\u0027s home yourself"
+                    },
+        "answer":  "A",
+        "rationale":  "Documented attempts on all channels, then escalation — never silent closure."
+    },
+    {
+        "id":  69,
+        "category":  "Non-Reporting Vehicles \u0026 REDO",
+        "type":  "Single answer",
+        "question":  "An NR vehicle\u0027s tracker SIM is found expired/blocked. What is the correct path?",
+        "options":  {
+                        "A":  "Coordinate SIM renewal/reactivation through the company\u0027s process, inform the client, and verify the device reports again afterwards",
+                        "B":  "Tell the client to buy a new SIM from the market and insert it",
+                        "C":  "Leave it — SIM issues fix themselves",
+                        "D":  "Replace the whole tracker at client cost immediately"
+                    },
+        "answer":  "A",
+        "rationale":  "SIM lifecycle is managed through process, and reconnection is verified, not assumed."
+    },
+    {
+        "id":  70,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "What are the roles of GPS and GSM in a vehicle tracker?",
+        "options":  {
+                        "A":  "GSM is only for voice calls to the driver",
+                        "B":  "Both do the same job",
+                        "C":  "GPS sends data; GSM finds the location",
+                        "D":  "GPS determines the vehicle\u0027s location from satellites; GSM (mobile network) transmits that data to the server"
+                    },
+        "answer":  "D",
+        "rationale":  "GPS locates, GSM communicates. Confusing the two leads to wrong fault diagnosis."
+    },
+    {
+        "id":  71,
+        "category":  "Tracking Technology Basics",
+        "type":  "Multi-select",
+        "question":  "A vehicle\u0027s location on the portal is updating but with a delay. Possible reasons? (Select all that apply)",
+        "options":  {
+                        "A":  "The device\u0027s reporting interval setting",
+                        "B":  "The client has not paid his electricity bill",
+                        "C":  "Server/processing delay",
+                        "D":  "Weak mobile network coverage in the area"
+                    },
+        "answer":  "A, C, D",
+        "rationale":  "Coverage, reporting interval and processing all affect how \u0027live\u0027 the position is."
+    },
+    {
+        "id":  72,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "The portal shows \u0027Ignition ON\u0027 but the client insists the vehicle is parked with engine off. Possible cause?",
+        "options":  {
+                        "A":  "Ignition sensing/wiring issue or incorrect installation — verify with the client, log it and raise a technical check",
+                        "B":  "The SIM is expired",
+                        "C":  "GPS satellites are faulty",
+                        "D":  "The client is always wrong"
+                    },
+        "answer":  "A",
+        "rationale":  "Ignition status comes from a wired input; wrong status usually means wiring/installation."
+    },
+    {
+        "id":  73,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "How does engine immobilization work?",
+        "options":  {
+                        "A":  "It locks the steering wheel",
+                        "B":  "A relay cuts the fuel pump or starter circuit on command, preventing the engine from running/restarting",
+                        "C":  "It applies the brakes remotely",
+                        "D":  "It drains the vehicle\u0027s battery"
+                    },
+        "answer":  "B",
+        "rationale":  "A relay interrupts fuel/starter — it does not brake or steer the vehicle."
+    },
+    {
+        "id":  74,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "What is a geo-fence?",
+        "options":  {
+                        "A":  "A police checkpoint zone",
+                        "B":  "A type of tracker antenna",
+                        "C":  "A physical fence at the client\u0027s premises",
+                        "D":  "A virtual boundary on the map; the system alerts when the vehicle enters or exits it"
+                    },
+        "answer":  "D",
+        "rationale":  "Virtual boundary, entry/exit alerts — the basis of route/area monitoring."
+    },
+    {
+        "id":  75,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "Why can the portal\u0027s trip distance differ slightly from the vehicle\u0027s odometer?",
+        "options":  {
+                        "A":  "The driver is stealing fuel",
+                        "B":  "The device is definitely faulty",
+                        "C":  "The portal is always wrong",
+                        "D":  "Portal distance is calculated from GPS positions, while the odometer counts wheel rotations; small differences are normal"
+                    },
+        "answer":  "D",
+        "rationale":  "Two different measurement methods — small variance is expected, large variance is investigated."
+    },
+    {
+        "id":  76,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "Why can GPS speed differ a little from the speedometer reading?",
+        "options":  {
+                        "A":  "GPS speed is measured by the SIM",
+                        "B":  "The tracker is broken whenever they differ",
+                        "C":  "Speedometers are always exact",
+                        "D":  "GPS speed is calculated from position change over time; speedometers have their own calibration error — small differences are normal"
+                    },
+        "answer":  "D",
+        "rationale":  "Both have tolerances; judge by size and consistency of the difference."
+    },
+    {
+        "id":  77,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "What is the purpose of the tracker\u0027s internal backup battery?",
+        "options":  {
+                        "A":  "To start the vehicle if its battery dies",
+                        "B":  "To charge the driver\u0027s phone",
+                        "C":  "To keep the device reporting for a limited time if main power is disconnected or tampered with",
+                        "D":  "To power the vehicle\u0027s lights"
+                    },
+        "answer":  "C",
+        "rationale":  "Backup power buys tracking time after a disconnect — the window for recovery."
+    },
+    {
+        "id":  78,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "The tracker SIM is blocked/expired. What happens?",
+        "options":  {
+                        "A":  "Location becomes more accurate",
+                        "B":  "The vehicle is immobilized automatically",
+                        "C":  "The device cannot transmit data to the server, so the vehicle appears offline even if GPS is working",
+                        "D":  "Only voice calls stop; tracking continues"
+                    },
+        "answer":  "C",
+        "rationale":  "No SIM data = no communication = offline, whatever the GPS sees."
+    },
+    {
+        "id":  79,
+        "category":  "Tracking Technology Basics",
+        "type":  "Multi-select",
+        "question":  "Which factors can make the reported location inaccurate? (Select all that apply)",
+        "options":  {
+                        "A":  "Poor antenna placement during installation",
+                        "B":  "Tall buildings and covered/basement parking",
+                        "C":  "GPS jamming",
+                        "D":  "The colour of the vehicle"
+                    },
+        "answer":  "A, B, C",
+        "rationale":  "Signal blockage, jamming and bad installation degrade accuracy — paint does not."
+    },
+    {
+        "id":  80,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "A client asks why the vehicle icon \u0027jumps\u0027 instead of moving smoothly. Correct explanation?",
+        "options":  {
+                        "A":  "The driver is switching the device on and off",
+                        "B":  "His internet is too fast",
+                        "C":  "The vehicle is teleporting due to a fault",
+                        "D":  "The device reports at intervals and the portal updates on each report; network delay can make movement look jumpy"
+                    },
+        "answer":  "D",
+        "rationale":  "Interval reporting plus network delay = stepped movement on screen."
+    },
+    {
+        "id":  81,
+        "category":  "Tracking Technology Basics",
+        "type":  "Single answer",
+        "question":  "A temperature sensor shows a sudden impossible value (e.g., 327°C) while previous readings were normal. Correct interpretation?",
+        "options":  {
+                        "A":  "Real temperature spike — cargo destroyed",
+                        "B":  "Sensor/device fault producing an error value — inform the client, check the trend, raise a technical ticket",
+                        "C":  "The portal is showing Fahrenheit",
+                        "D":  "Ignore all temperature readings forever"
+                    },
+        "answer":  "B",
+        "rationale":  "Impossible sentinel values are fault codes, not measurements."
+    },
+    {
+        "id":  82,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Single answer",
+        "question":  "A fleet manager wants a daily movement report for all his vehicles. Correct handling?",
+        "options":  {
+                        "A":  "Tell him reports are not part of the service",
+                        "B":  "Ask him to note locations manually",
+                        "C":  "Generate/schedule the report from the portal for the correct vehicles and date range, and confirm he receives it",
+                        "D":  "Send him screenshots of the map"
+                    },
+        "answer":  "C",
+        "rationale":  "Reports are a core fleet service — correct vehicles, correct dates, confirmed delivery."
+    },
+    {
+        "id":  83,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Single answer",
+        "question":  "What does a trip report mainly show?",
+        "options":  {
+                        "A":  "Driver\u0027s salary details",
+                        "B":  "Vehicle insurance status",
+                        "C":  "Trip start/end time and location, distance travelled, duration, stops and speed summary",
+                        "D":  "Fuel station prices"
+                    },
+        "answer":  "C",
+        "rationale":  "Trip reports summarize journeys: times, places, distance, stops, speed."
+    },
+    {
+        "id":  84,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Single answer",
+        "question":  "Why do fleet managers use overspeed reports?",
+        "options":  {
+                        "A":  "To test the tracker",
+                        "B":  "To identify risky driving, counsel drivers, and reduce accidents/challans",
+                        "C":  "To calculate driver overtime",
+                        "D":  "To increase vehicle speed"
+                    },
+        "answer":  "B",
+        "rationale":  "Overspeed data is a safety and discipline tool."
+    },
+    {
+        "id":  85,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Single answer",
+        "question":  "Idle-time reports mainly help the client control:",
+        "options":  {
+                        "A":  "Driver attendance",
+                        "B":  "Office electricity bills",
+                        "C":  "Fuel wastage from long engine idling",
+                        "D":  "Tyre wear"
+                    },
+        "answer":  "C",
+        "rationale":  "Idling burns fuel without moving — idle reports expose that cost."
+    },
+    {
+        "id":  86,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Single answer",
+        "question":  "A client disputes a report showing his vehicle in another city when he says it never left Karachi. Correct approach?",
+        "options":  {
+                        "A":  "Tell the client the system is never wrong",
+                        "B":  "Delete that day\u0027s data",
+                        "C":  "Check the raw track for GPS jumps/drift, explain findings honestly, escalate to technical if data looks faulty, and never edit tracking data",
+                        "D":  "Alter the report to match the client\u0027s claim"
+                    },
+        "answer":  "C",
+        "rationale":  "Investigate and explain; data is never edited to please anyone."
+    },
+    {
+        "id":  87,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Multi-select",
+        "question":  "Which items belong in a trip summary? (Select all that apply)",
+        "options":  {
+                        "A":  "Maximum speed and stops",
+                        "B":  "Start and end time/location",
+                        "C":  "Distance and duration",
+                        "D":  "Driver\u0027s home address"
+                    },
+        "answer":  "A, B, C",
+        "rationale":  "Trip summaries cover the journey, not the driver\u0027s private details."
+    },
+    {
+        "id":  88,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Single answer",
+        "question":  "What is the purpose of landmarks/POIs in fleet tracking?",
+        "options":  {
+                        "A":  "Marking important places (depots, customer sites, stands) so arrivals/departures and reports reference named locations",
+                        "B":  "Decorating the map",
+                        "C":  "Blocking vehicles from entering areas",
+                        "D":  "Replacing geo-fences entirely"
+                    },
+        "answer":  "A",
+        "rationale":  "Named places make alerts and reports meaningful to the client."
+    },
+    {
+        "id":  89,
+        "category":  "Fleet Management \u0026 Reports",
+        "type":  "Single answer",
+        "question":  "What is driver identification (e.g., iButton/RFID tag) used for?",
+        "options":  {
+                        "A":  "Knowing which driver is driving which vehicle, for accountability, reports and unauthorized-use alerts",
+                        "B":  "Paying tolls automatically",
+                        "C":  "Tracking the driver\u0027s phone",
+                        "D":  "Starting the vehicle without a key"
+                    },
+        "answer":  "A",
+        "rationale":  "Driver ID ties trips and behaviour to a person, not just a vehicle."
+    },
+    {
+        "id":  90,
+        "category":  "Shift Handover, Logging \u0026 Escalation",
+        "type":  "Multi-select",
+        "question":  "Which information MUST be passed in a shift handover? (Select all that apply)",
+        "options":  {
+                        "A":  "Ongoing/unresolved emergencies and active recoveries",
+                        "B":  "Pending complaints, technical tickets and scheduled work",
+                        "C":  "Personal gossip about colleagues",
+                        "D":  "System/portal outages and special management instructions"
+                    },
+        "answer":  "A, B, D",
+        "rationale":  "Emergencies, pending work, outages and instructions — the next shift must start fully informed."
+    },
+    {
+        "id":  91,
+        "category":  "Shift Handover, Logging \u0026 Escalation",
+        "type":  "Single answer",
+        "question":  "Why must every alert and call action be logged with timestamps?",
+        "options":  {
+                        "A":  "For accountability, follow-up continuity, and as a legal/operational record if the case is questioned later",
+                        "B":  "To fill the register",
+                        "C":  "Logging is optional if you remember everything",
+                        "D":  "So the supervisor can punish CSOs"
+                    },
+        "answer":  "A",
+        "rationale":  "If it isn\u0027t logged, it didn\u0027t happen — especially in theft and dispute cases."
+    },
+    {
+        "id":  92,
+        "category":  "Shift Handover, Logging \u0026 Escalation",
+        "type":  "Single answer",
+        "question":  "Your supervisor is unreachable during a serious emergency. What do you do?",
+        "options":  {
+                        "A":  "Wait for him, however long it takes",
+                        "B":  "Close the alert and note \u0027supervisor unavailable\u0027",
+                        "C":  "Ask the client to handle it himself",
+                        "D":  "Escalate to the next level/management immediately and continue the SOP response without delay"
+                    },
+        "answer":  "D",
+        "rationale":  "Escalation chains exist so emergencies never wait on one person."
+    },
+    {
+        "id":  93,
+        "category":  "Shift Handover, Logging \u0026 Escalation",
+        "type":  "Single answer",
+        "question":  "You find the previous shift\u0027s log incomplete for an ongoing case. Correct action?",
+        "options":  {
+                        "A":  "Ignore it — it is not your shift\u0027s problem",
+                        "B":  "Delete the incomplete log",
+                        "C":  "Fill the gaps from your imagination so it looks complete",
+                        "D":  "Complete what you can from available data, inform the supervisor about the gap, and never fabricate entries"
+                    },
+        "answer":  "D",
+        "rationale":  "Reconstruct from evidence, report the gap, never invent record entries."
+    },
+    {
+        "id":  94,
+        "category":  "Shift Handover, Logging \u0026 Escalation",
+        "type":  "Multi-select",
+        "question":  "A good log entry contains: (Select all that apply)",
+        "options":  {
+                        "A":  "Your personal opinion of the customer",
+                        "B":  "Time, caller and vehicle involved",
+                        "C":  "Issue reported and action taken",
+                        "D":  "Outcome or next step with owner"
+                    },
+        "answer":  "B, C, D",
+        "rationale":  "Time, parties, issue, action, outcome — factual and complete."
+    },
+    {
+        "id":  95,
+        "category":  "Shift Handover, Logging \u0026 Escalation",
+        "type":  "Single answer",
+        "question":  "The tracking portal goes down during your shift. Correct handling?",
+        "options":  {
+                        "A":  "Go home — no portal, no work",
+                        "B":  "Wait silently for it to return",
+                        "C":  "Inform supervisor/IT immediately, log alerts and calls manually, and inform clients about service impact as per SOP",
+                        "D":  "Tell clients the company has closed"
+                    },
+        "answer":  "C",
+        "rationale":  "Outages are escalated, work continues manually, clients are informed per SOP."
+    },
+    {
+        "id":  96,
+        "category":  "Discipline \u0026 Conduct",
+        "type":  "Single answer",
+        "question":  "What is the CSO daily break schedule and its rules?",
+        "options":  {
+                        "A":  "First CSO 1:00–2:00 PM, second CSO 2:00–3:00 PM; stay inside the office during the break, do not leave the premises and do not go to the rooftop",
+                        "B":  "Break only on Fridays",
+                        "C":  "Break whenever you feel like it, anywhere",
+                        "D":  "Two hours for everyone at the same time"
+                    },
+        "answer":  "A",
+        "rationale":  "Fixed staggered hours so the control room is never empty; break is taken inside the office."
+    },
+    {
+        "id":  97,
+        "category":  "Discipline \u0026 Conduct",
+        "type":  "Single answer",
+        "question":  "When may a CSO use his personal mobile phone?",
+        "options":  {
+                        "A":  "Only as allowed — during the break (10 minutes allocated) and emergencies; never while handling calls/alerts",
+                        "B":  "Never bring a phone to office",
+                        "C":  "Only for watching videos between calls",
+                        "D":  "Anytime, including during customer calls"
+                    },
+        "answer":  "A",
+        "rationale":  "Personal phone use is confined to the break allocation; attention on duty belongs to alerts and clients."
+    },
+    {
+        "id":  98,
+        "category":  "Discipline \u0026 Conduct",
+        "type":  "Single answer",
+        "question":  "Management is absent and call volume is high. What is expected of you?",
+        "options":  {
+                        "A":  "Relax — nobody is watching",
+                        "B":  "Maintain discipline and SOP adherence, prioritize urgent alerts, support colleagues so no call goes unanswered, escalate emergencies by phone, and keep accurate handover logs",
+                        "C":  "Handle only easy calls",
+                        "D":  "Close the control room early"
+                    },
+        "answer":  "B",
+        "rationale":  "Professionalism is what you do unsupervised."
+    },
+    {
+        "id":  99,
+        "category":  "Discipline \u0026 Conduct",
+        "type":  "Single answer",
+        "question":  "A colleague asks you to WhatsApp him a screenshot of a client\u0027s live location on his personal number \u0027just to check\u0027. Correct response?",
+        "options":  {
+                        "A":  "Send it — he is a colleague",
+                        "B":  "Refuse: client data stays within authorized systems/channels; sharing to personal devices is a confidentiality breach",
+                        "C":  "Send only the map without the vehicle number",
+                        "D":  "Send it but delete the chat afterwards"
+                    },
+        "answer":  "B",
+        "rationale":  "Client data never leaves authorized systems, colleague or not."
+    },
+    {
+        "id":  100,
+        "category":  "Discipline \u0026 Conduct",
+        "type":  "Single answer",
+        "question":  "A client offers you money to delete his vehicle\u0027s tracking history / ignore alerts. What do you do?",
+        "options":  {
+                        "A":  "Ignore the offer and tell nobody",
+                        "B":  "Refuse politely and report the offer to management immediately",
+                        "C":  "Accept if the amount is small",
+                        "D":  "Negotiate a higher amount"
+                    },
+        "answer":  "B",
+        "rationale":  "Bribery is refused and reported — always."
+    }
+]
