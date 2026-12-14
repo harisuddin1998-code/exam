@@ -5,7 +5,7 @@ const crypto = require('crypto');
 
 const PORT = process.env.PORT || 6018;
 const ROOT = __dirname;
-const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/questions.json'), 'utf8').replace(/^\uFEFF/, ''));
+const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8').replace(/^\uFEFF/, ''));
 const resultFile = path.join(ROOT, 'data/results.json');
 if (!fs.existsSync(resultFile)) fs.writeFileSync(resultFile, '[]');
 const ADMIN_USER = process.env.ADMIN_USER || 'admin';
